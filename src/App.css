@@ -33,8 +33,8 @@
   }
 }
 
-.card {
-  padding: 2em;
+Card {
+  background-color: red;
 }
 
 .read-the-docs {
